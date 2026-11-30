@@ -17,7 +17,7 @@ I build web applications from interface to database with TypeScript, React, Pyth
 
 - Turns service-agreement PDFs into structured records. Missing values stay unknown, and conflicting ones go to human review.
 - Isolates tenants with PostgreSQL row-level security and parses uploads in network-less containers, with automated tests, CI and documented evaluation limits.
-- Evaluated model-assisted extraction against gates fixed in advance. It raised held-out accuracy but failed those gates, so the runtime stays rules-only.
+- Evaluated model-assisted document extraction on held-out synthetic documents, measuring field accuracy and reliability against predefined criteria.
 
 **[Case study&nbsp;↗](https://engineering-portfolio.nova-zandkarimi.workers.dev/projects/proper-papers/)** · **[Source&nbsp;↗](https://github.com/Novaav/proper-papers)** · Source available · Local project, no hosted demo
 
