@@ -97,7 +97,13 @@ Technologies I've worked with through education, internships, and projects.
 **Front End Developer — Medieinstitutet**<br>
 Higher Vocational Education · 400 YH credits · Graduated May 2026
 
-Professional frontend internship experience, including work with backend-connected applications and collaborative development. This includes a frontend development internship at [ENDA](https://enda.se).
+**Frontend Developer Intern — [ENDA](https://enda.se)**<br>
+Feb–May 2026<br>
+Built admin messaging interfaces in React/Next.js and contributed to Hono APIs, Prisma/PostgreSQL and real-time integration, collaborating with a backend engineer.
+
+**Frontend Developer Intern — Tegel Consulting**<br>
+2025<br>
+Contributed to Privacy Analyser using React, TypeScript and Next.js, building responsive UI components and integrating APIs.
 
 **University coursework**
 - Introduction to Programming in C# — Luleå University of Technology, 7.5 hp · Completed October 2026
